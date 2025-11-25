@@ -1,0 +1,126 @@
+
+.hero-header {
+    /* 1. Imagem de fundo */
+    background-image: url('bg-3.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    /* 2. Altura minima */
+    min-height: 100vh;
+
+    /* 3. Flexbox para centralizar o texto */
+    text-align: center;
+    position: relative;
+    color: white;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 8px, 6rem);   /* responsivo */;
+    position: absolute;
+    top: 43%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2; /* Coloca o texto acima do overlay */
+    padding: 0 2rem;
+    width: 100%;
+    /*-webkit-text-stroke: 2px  rgba(0, 0, 0, 0.5);
+    paint-order: stroke fill;*/
+    }
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(
+        ellipse at center,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, 0) 30%,
+        rgba(0, 0, 0, 0.5) 100%
+    );
+}
+
+/* =================== Botoes ============================== */
+
+.hero-pages {
+    position: absolute;
+    top: 20px;
+    right: 120px;;
+}
+
+.hero-pages li {
+    list-style-type: none;
+    background-color: rgb(158, 235, 223);
+    display: inline-block;
+    padding: 3px;
+    margin: 8px;
+}
+
+.hero-pages a {
+    background-color: rgb(85, 102, 106);
+    padding: 15px;
+    text-decoration: none; /* Remove underline from links */
+    color: white;
+    display: block;
+}
+*/
+.hero-button {
+    background-color: rgba(0, 0, 0, 0.7); /* Black with 50% opacity */
+    font-size: 1.3em;
+    color: white;
+    position : absolute;
+    bottom: 300px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 13px;
+    text-decoration: none;
+    border-bottom: 2px solid white;
+    
+}
+
+/* ===================== ARTIGO ============================ */
+
+#tecnologias-container {
+    background-color: rgba(155, 184, 180, 0.7);
+    border : 2px solid #000;
+}
+
+.tecnologias-lista {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 1px 60px 1px 60px;
+}
+
+.tecnologias-menu {
+    background-color: white;
+    padding: 10px;
+}
+
+.titulos-tecnologias {
+    background-color: rgba(187, 220, 215, 0.7);
+    margin: 5px;
+    padding: 5px;
+}
+
+.tecnologia-link-html {
+    background-color: antiquewhite;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+/* ===================== FOOTER ============================ */
+
+.hero-footer {
+    background-color: rgb(131, 134, 135);
+    justify-content: center;
+    display: flex;
+    align-items: flex-end;
+    height: 60px;
+}
+.p-footer {
+    color: white;
+}
